@@ -35,6 +35,7 @@ public static void main(String[] args) throws IOException {
                 if (steps == 0) steps = 6;
                 travelled += steps;
                 currentIndex = j;
+                System.out.println("Current: " + currentIndex + " Steps: " + steps + " Travelled: " + travelled);
                 break;
             }
         }
